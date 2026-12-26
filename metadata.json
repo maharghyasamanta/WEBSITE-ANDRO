@@ -1,0 +1,6 @@
+{
+  "name": "Resutoran",
+  "description": "レストラン Resutoran — Interactive 3D craft drinks and dum biryani showcase with live dine-in table ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

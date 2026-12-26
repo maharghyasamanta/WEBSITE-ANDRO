@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Resutoran</string>
+    <string name="brand_jp">レストラン</string>
+    <string name="brand_en">Resutoran</string>
+    <string name="landing_kicker">Walk-In Dine-In Service</string>
+    <string name="landing_title">Resutoran Table &amp; Menu</string>
+    <string name="landing_subtitle">Chilled craft sodas, Campa 50-Year heritage cans &amp; slow-cooked dum biryanis. No reservations, no login required.</string>
+    <string name="customer_view_title">Customer View</string>
+    <string name="customer_view_desc">Browse chilled drinks and dum biryanis, pick your table and seat, add dish notes, and track your order live from kitchen to table.</string>
+    <string name="restaurant_view_title">Restaurant View</string>
+    <string name="restaurant_view_desc">Live floor and kitchen desk showing active tables, instant incoming order alerts, kitchen status board, and printable per-table QR codes.</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_story">Scroll Story</string>
+    <string name="nav_showcase">3D Studio</string>
+    <string name="nav_table">Order at Table</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_contact">Contact</string>
+    <string name="action_add_to_cart">Add to cart</string>
+    <string name="action_learn_more">Learn More</string>
+    <string name="action_place_order">Place Order</string>
+    <string name="action_back_all_views">All views &amp; menu</string>
+</resources>
